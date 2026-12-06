@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PixelArt")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4eefac672e6ac370318cd7f41a82e07420cf74ff")]
 [assembly: System.Reflection.AssemblyProductAttribute("PixelArt")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PixelArt")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
