@@ -1,0 +1,1 @@
+To prosty projekt na studia aby pokazac dzialanie canvas widget. 
